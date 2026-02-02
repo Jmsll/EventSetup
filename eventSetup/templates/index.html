@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Index</title>
+    <link rel="stylesheet" href="/static/bootstrap-3.4.1-dist/css/bootstrap.css">
+    <style>
+        .index-box {
+            margin-top: 50px;
+            margin-left: auto;
+            margin-right: auto;
+            width: 450px;
+            border: 1px solid #ddd;
+            padding: 30px;
+        }
+        .report-box {
+            margin-top: 50px;
+            margin-left: auto;
+            margin-right: auto;
+            width: 450px;
+            border: 1px solid #ddd;
+            padding: 30px;
+<!--            text-align: center;-->
+        }
+
+    </style>
+</head>
+<body>
+<div class="index-box">
+
+    <a href="/newRegistration" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-primary btn-lg btn-block"> New Registration </button>
+    </a>
+    <a href="/modifyExist" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-primary btn-lg btn-block"> Registration Update</button>
+    </a>
+    <a href="/delete" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-primary btn-lg btn-block"> Registration Delete</button>
+    </a>
+    <a href="/checkExistRegistration" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-primary btn-lg btn-block"> Registration Checking</button>
+    </a>
+</div>
+<div class="report-box">
+    <a href="/countOfMeal" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-default btn-lg btn-block"> Report Of Meal Counts</button>
+    </a>
+    <a href="/countOfHotelRoom" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-default btn-lg btn-block"> Report Of Hotel Counts</button>
+    </a>
+    <a href="/costOfEvent" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-default btn-lg btn-block"> Report Of Event Cost</button>
+    </a>
+    <a href="/departmentRegistration" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-default btn-lg btn-block"> Report Of Department Cost</button>
+    </a>
+</div>
+    <script src="/static/jquery-3.6.0.min.js"></script>
+    <script src="/static/bootstrap-3.4.1-dist/js/bootstrap.js"></script>
+</body>
+</html>

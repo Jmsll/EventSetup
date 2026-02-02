@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Department Cost</title>
+    <link rel="stylesheet" href="/static/bootstrap-3.4.1-dist/css/bootstrap.css">
+    <style>
+        .department-box {
+            margin-top: 80px;
+            margin-left: auto;
+            margin-right: auto;
+            width: 450px;
+            border: 1px solid #ddd;
+            padding: 60px;
+        }
+        .department-box h1 {
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+<div class="department-box">
+<h1>Department Cost Registration</h1>
+    <form method="post" action="/departmentCost">
+      <div class="form-group">
+        <legend>Please select department：</legend>
+        <label for="department1">
+            <input type="radio"  id="department1" name="department" value="1" checked> Electrical
+        </label><br>
+        <label for="department2">
+            <input type="radio"  id="department2" name="department" value="2"> Industrial
+        </label><br>
+        <label for="department3">
+            <input type="radio" id="department3" name="department" value="3"> System
+        </label><br>
+        <label for="department4">
+            <input type="radio" id="department4" name="department" value="4"> Mobility
+        </label><br>
+      </div>
+        <input type="submit" value="submit">
+<!--      <button type="submit" class="btn btn-default">Submit</button>-->
+
+    </form>
+    <a href="/" class="btn btn-primary btn-lg active" role="button">
+        <button type="button" class="btn btn-default btn-lg btn-block"> Back To Index</button>
+    </a>
+
+</div>
+    <script src="/static/jquery-3.6.0.min.js"></script>
+    <script src="/static/bootstrap-3.4.1-dist/js/bootstrap.js"></script>
+</body>
+</html>
